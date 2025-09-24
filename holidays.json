@@ -1,0 +1,17 @@
+{
+  "country": "Pakistan",
+  "countryCode": "PK",
+  "holidays": [
+    {
+      "date": "2026-03-14",
+      "localName": "Dia de la Constitució",
+      "name": "Constitution Day",
+      "countryCode": "AD",
+      "fixed": false,
+      "global": true,
+      "counties": null,
+      "launchYear": null,
+      "types": ["Public"]
+    }
+  ]
+}
